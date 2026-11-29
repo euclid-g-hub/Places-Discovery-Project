@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+.github
+__pycache__
+*.pyc
+.pytest_cache
+.ipynb_checkpoints
+.venv
+venv
+*.sqlite
+data/
+samples/
+*.md
+notebooks/

@@ -1,0 +1,11 @@
+id,region_code,city,search_term,status,results_count,completed_at
+1,FL,Miami,personal injury lawyer,done,20,2026-11-30T02:14:03+00:00
+2,FL,Miami,car accident lawyer,done,18,2026-11-30T02:14:11+00:00
+3,FL,Tampa,personal injury attorney,done,16,2026-11-30T02:14:19+00:00
+4,FL,Orlando,trial lawyers,done,14,2026-11-30T02:14:27+00:00
+5,FL,Jacksonville,wrongful death lawyer,done,11,2026-11-30T02:14:35+00:00
+6,TX,Houston,truck accident lawyer,done,20,2026-11-30T02:14:43+00:00
+7,TX,Dallas,car accident lawyer,done,20,2026-11-30T02:14:51+00:00
+8,TX,Austin,motorcycle accident lawyer,done,8,2026-11-30T02:14:59+00:00
+9,GA,Atlanta,trial lawyers,done,19,2026-11-30T02:15:07+00:00
+10,GA,Savannah,medical malpractice attorney,pending,0,

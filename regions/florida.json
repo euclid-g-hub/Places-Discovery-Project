@@ -1,0 +1,124 @@
+{
+  "code": "FL",
+  "name": "Florida",
+  "db_filename": "phase1.sqlite",
+  "csv_filename": "phase1_firms.csv",
+  "search_radius_meters": 50000,
+  "max_api_calls": 200,
+  "search_terms": [
+    "personal injury lawyer",
+    "personal injury attorney",
+    "car accident lawyer",
+    "truck accident lawyer",
+    "motorcycle accident lawyer",
+    "slip and fall lawyer",
+    "wrongful death lawyer",
+    "medical malpractice attorney",
+    "workers compensation attorney",
+    "injury law firm",
+    "plaintiff law firm",
+    "trial lawyers"
+  ],
+  "cities": [
+    {
+      "name": "Miami",
+      "lat": 25.7617,
+      "lng": -80.1918
+    },
+    {
+      "name": "Fort Lauderdale",
+      "lat": 26.1224,
+      "lng": -80.1373
+    },
+    {
+      "name": "West Palm Beach",
+      "lat": 26.7153,
+      "lng": -80.0534
+    },
+    {
+      "name": "Boca Raton",
+      "lat": 26.3683,
+      "lng": -80.1289
+    },
+    {
+      "name": "Tampa",
+      "lat": 27.9506,
+      "lng": -82.4572
+    },
+    {
+      "name": "St. Petersburg",
+      "lat": 27.7676,
+      "lng": -82.6403
+    },
+    {
+      "name": "Clearwater",
+      "lat": 27.9659,
+      "lng": -82.8001
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383,
+      "lng": -81.3792
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 30.3322,
+      "lng": -81.6557
+    },
+    {
+      "name": "Tallahassee",
+      "lat": 30.4383,
+      "lng": -84.2807
+    },
+    {
+      "name": "Pensacola",
+      "lat": 30.4213,
+      "lng": -87.2169
+    },
+    {
+      "name": "Naples",
+      "lat": 26.142,
+      "lng": -81.7948
+    },
+    {
+      "name": "Fort Myers",
+      "lat": 26.6406,
+      "lng": -81.8723
+    },
+    {
+      "name": "Sarasota",
+      "lat": 27.3364,
+      "lng": -82.5307
+    },
+    {
+      "name": "Gainesville",
+      "lat": 29.6516,
+      "lng": -82.3248
+    },
+    {
+      "name": "Daytona Beach",
+      "lat": 29.2108,
+      "lng": -81.0228
+    },
+    {
+      "name": "Lakeland",
+      "lat": 28.0395,
+      "lng": -81.9498
+    },
+    {
+      "name": "Ocala",
+      "lat": 29.1872,
+      "lng": -82.1401
+    },
+    {
+      "name": "Hialeah",
+      "lat": 25.8576,
+      "lng": -80.2781
+    },
+    {
+      "name": "Coral Springs",
+      "lat": 26.271,
+      "lng": -80.2706
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+services:
+  - type: cron
+    name: places-discovery
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    schedule: "0 2 1 * *"
+    envVars:
+      - key: GOOGLE_MAPS_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false

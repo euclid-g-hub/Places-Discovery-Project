@@ -1,0 +1,114 @@
+{
+  "code": "GA",
+  "name": "Georgia",
+  "db_filename": "phase1_ga.sqlite",
+  "csv_filename": "phase1_ga_firms.csv",
+  "search_radius_meters": 50000,
+  "max_api_calls": 200,
+  "search_terms": [
+    "personal injury lawyer",
+    "personal injury attorney",
+    "car accident lawyer",
+    "truck accident lawyer",
+    "motorcycle accident lawyer",
+    "slip and fall lawyer",
+    "wrongful death lawyer",
+    "medical malpractice attorney",
+    "workers compensation attorney",
+    "injury law firm",
+    "plaintiff law firm",
+    "trial lawyers"
+  ],
+  "cities": [
+    {
+      "name": "Atlanta",
+      "lat": 33.749,
+      "lng": -84.388
+    },
+    {
+      "name": "Sandy Springs",
+      "lat": 33.9304,
+      "lng": -84.3733
+    },
+    {
+      "name": "Marietta",
+      "lat": 33.9526,
+      "lng": -84.5499
+    },
+    {
+      "name": "Alpharetta",
+      "lat": 34.0754,
+      "lng": -84.2941
+    },
+    {
+      "name": "Roswell",
+      "lat": 34.0232,
+      "lng": -84.3616
+    },
+    {
+      "name": "Lawrenceville",
+      "lat": 33.9562,
+      "lng": -83.9879
+    },
+    {
+      "name": "Decatur",
+      "lat": 33.7748,
+      "lng": -84.2963
+    },
+    {
+      "name": "Duluth",
+      "lat": 34.0029,
+      "lng": -84.1446
+    },
+    {
+      "name": "Athens",
+      "lat": 33.9519,
+      "lng": -83.3576
+    },
+    {
+      "name": "Macon",
+      "lat": 32.8407,
+      "lng": -83.6324
+    },
+    {
+      "name": "Columbus",
+      "lat": 32.4609,
+      "lng": -84.9877
+    },
+    {
+      "name": "Augusta",
+      "lat": 33.4735,
+      "lng": -82.0105
+    },
+    {
+      "name": "Savannah",
+      "lat": 32.0809,
+      "lng": -81.0912
+    },
+    {
+      "name": "Brunswick",
+      "lat": 31.1499,
+      "lng": -81.4915
+    },
+    {
+      "name": "Gainesville",
+      "lat": 34.2979,
+      "lng": -83.8241
+    },
+    {
+      "name": "Albany",
+      "lat": 31.5785,
+      "lng": -84.1557
+    },
+    {
+      "name": "Valdosta",
+      "lat": 30.8327,
+      "lng": -83.2785
+    },
+    {
+      "name": "Warner Robins",
+      "lat": 32.613,
+      "lng": -83.6242
+    }
+  ]
+}

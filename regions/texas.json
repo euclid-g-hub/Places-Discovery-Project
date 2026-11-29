@@ -1,0 +1,164 @@
+{
+  "code": "TX",
+  "name": "Texas",
+  "db_filename": "phase1_tx.sqlite",
+  "csv_filename": "phase1_tx_firms.csv",
+  "search_radius_meters": 50000,
+  "max_api_calls": 250,
+  "search_terms": [
+    "personal injury lawyer",
+    "personal injury attorney",
+    "car accident lawyer",
+    "truck accident lawyer",
+    "motorcycle accident lawyer",
+    "slip and fall lawyer",
+    "wrongful death lawyer",
+    "medical malpractice attorney",
+    "workers compensation attorney",
+    "injury law firm",
+    "plaintiff law firm",
+    "trial lawyers"
+  ],
+  "cities": [
+    {
+      "name": "Dallas",
+      "lat": 32.7767,
+      "lng": -96.797
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7555,
+      "lng": -97.3308
+    },
+    {
+      "name": "Plano",
+      "lat": 33.0198,
+      "lng": -96.6989
+    },
+    {
+      "name": "Arlington",
+      "lat": 32.7357,
+      "lng": -97.1081
+    },
+    {
+      "name": "Frisco",
+      "lat": 33.1507,
+      "lng": -96.8236
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814,
+      "lng": -96.9489
+    },
+    {
+      "name": "Garland",
+      "lat": 32.9126,
+      "lng": -96.6389
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604,
+      "lng": -95.3698
+    },
+    {
+      "name": "Sugar Land",
+      "lat": 29.6197,
+      "lng": -95.6349
+    },
+    {
+      "name": "The Woodlands",
+      "lat": 30.1658,
+      "lng": -95.4613
+    },
+    {
+      "name": "Pasadena",
+      "lat": 29.6911,
+      "lng": -95.2091
+    },
+    {
+      "name": "Austin",
+      "lat": 30.2672,
+      "lng": -97.7431
+    },
+    {
+      "name": "Round Rock",
+      "lat": 30.5083,
+      "lng": -97.6789
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241,
+      "lng": -98.4936
+    },
+    {
+      "name": "New Braunfels",
+      "lat": 29.703,
+      "lng": -98.1245
+    },
+    {
+      "name": "El Paso",
+      "lat": 31.7619,
+      "lng": -106.485
+    },
+    {
+      "name": "Lubbock",
+      "lat": 33.5779,
+      "lng": -101.8552
+    },
+    {
+      "name": "Amarillo",
+      "lat": 35.222,
+      "lng": -101.8313
+    },
+    {
+      "name": "Midland",
+      "lat": 31.9973,
+      "lng": -102.0779
+    },
+    {
+      "name": "Odessa",
+      "lat": 31.8457,
+      "lng": -102.3676
+    },
+    {
+      "name": "Corpus Christi",
+      "lat": 27.8006,
+      "lng": -97.3964
+    },
+    {
+      "name": "Galveston",
+      "lat": 29.3013,
+      "lng": -94.7977
+    },
+    {
+      "name": "McAllen",
+      "lat": 26.2034,
+      "lng": -98.23
+    },
+    {
+      "name": "Brownsville",
+      "lat": 25.9018,
+      "lng": -97.4975
+    },
+    {
+      "name": "Laredo",
+      "lat": 27.5306,
+      "lng": -99.4803
+    },
+    {
+      "name": "Tyler",
+      "lat": 32.3513,
+      "lng": -95.3011
+    },
+    {
+      "name": "Beaumont",
+      "lat": 30.0802,
+      "lng": -94.1266
+    },
+    {
+      "name": "Waco",
+      "lat": 31.5493,
+      "lng": -97.1467
+    }
+  ]
+}
